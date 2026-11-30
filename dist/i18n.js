@@ -18,9 +18,12 @@ window.BTALK_I18N = {
   },
   strings: {
     ko: {
-      'meta.title': '비톡파트너스 | 연결로 만드는 더 큰 가능성',
-      'meta.description': '의료기기 공급, 외국인환자 유치, 마케팅, 콘텐츠 제작을 연결하는 비톡파트너스. 국내를 넘어 글로벌 비즈니스의 가능성을 넓힙니다.',
-      'meta.ogDescription': '의료와 사람, 브랜드와 시장을 연결합니다. BTalk Partners.',
+      'owned.label': "운영 홈페이지",
+      'owned.description': "비톡파트너스가 제작하고 운영하는 다이아 PRF 홈페이지입니다.",
+      'owned.link': "다이아 PRF 홈페이지 방문",
+      'meta.title': '비톡파트너스 | 주식회사 비톡파트너스 공식 홈페이지',
+      'meta.description': '(주)비톡파트너스 공식 홈페이지. 의료기기 병원 공급, 외국인환자 유치, 통합 마케팅, 콘텐츠 제작과 글로벌 비즈니스를 소개합니다.',
+      'meta.ogDescription': '(주)비톡파트너스 공식 홈페이지. 의료기기 병원 공급, 외국인환자 유치, 통합 마케팅, 콘텐츠 제작과 글로벌 비즈니스를 소개합니다.',
       'lang.label': '언어 선택',
       'skip': '본문 바로가기',
       'brand.home': '비톡파트너스 홈',
@@ -42,7 +45,7 @@ window.BTALK_I18N = {
       'motion.play': '배경 영상 재생',
       'motion.pause': '배경 영상 멈춤',
       'about.title': '서로 다른 전문성이 만나,<br><span class="muted">새로운 기회가 되는 곳.</span>',
-      'about.p1': '비톡파트너스는 의료기기 공급, 외국인환자 유치, 마케팅, 콘텐츠 제작을 아우르는 비즈니스 파트너입니다.',
+      'about.p1': '주식회사 비톡파트너스는 의료기기 공급, 외국인환자 유치, 마케팅, 콘텐츠 제작을 아우르는 비즈니스 파트너입니다.',
       'about.p2': '각 분야의 경험을 연결해 파트너에게 필요한 해답을 찾고, 국내 시장을 넘어 더 넓은 무대에서 함께 성장할 기회를 만들어갑니다.',
       'film.title': '연결이 만드는<br>새로운 가능성.',
       'film.desc': '의료에서 브랜드까지.<br>비톡파트너스의 네 가지 비즈니스를 만나보세요.',
@@ -100,6 +103,9 @@ window.BTALK_I18N = {
       'footer.top': '맨 위로'
     },
     en: {
+      'owned.label': "Our website",
+      'owned.description': "The DIA PRF website is created and operated by BTalk Partners.",
+      'owned.link': "Visit the DIA PRF website",
       'meta.title': 'BTalk Partners | Greater Possibilities Through Connection',
       'meta.description': 'BTalk Partners connects medical device supply, international patient services, marketing, and content production, expanding business possibilities from Korea to the world.',
       'meta.ogDescription': 'Connecting medicine and people, brands and markets. BTalk Partners.',
@@ -182,6 +188,9 @@ window.BTALK_I18N = {
       'footer.top': 'Back to top'
     },
     zh: {
+      'owned.label': "运营网站",
+      'owned.description': "DIA PRF 网站由 BTalk Partners 制作并运营。",
+      'owned.link': "访问 DIA PRF 网站",
       'meta.title': 'BTalk Partners | 以连接创造更大的可能',
       'meta.description': 'BTalk Partners 连接医疗器械供应、外国患者招揽、营销与内容制作，将业务的可能性从韩国拓展至全球。',
       'meta.ogDescription': '连接医疗与人、品牌与市场。BTalk Partners。',
@@ -264,6 +273,9 @@ window.BTALK_I18N = {
       'footer.top': '返回顶部'
     },
     ja: {
+      'owned.label': "運営サイト",
+      'owned.description': "BTalk Partners が制作・運営する DIA PRF のウェブサイトです。",
+      'owned.link': "DIA PRF サイトを見る",
       'meta.title': 'BTalk Partners | つながりが生む、より大きな可能性',
       'meta.description': '医療機器の供給、外国人患者の誘致、マーケティング、コンテンツ制作をつなぐ BTalk Partners。韓国国内を越えて、グローバルビジネスの可能性を広げます。',
       'meta.ogDescription': '医療と人、ブランドと市場をつなぎます。BTalk Partners。',
@@ -346,6 +358,9 @@ window.BTALK_I18N = {
       'footer.top': 'トップへ戻る'
     },
     vi: {
+      'owned.label': "Website do chúng tôi vận hành",
+      'owned.description': "Website DIA PRF được BTalk Partners xây dựng và vận hành.",
+      'owned.link': "Truy cập website DIA PRF",
       'meta.title': 'BTalk Partners | Kết nối tạo nên những khả năng lớn hơn',
       'meta.description': 'BTalk Partners kết nối cung ứng thiết bị y tế, thu hút bệnh nhân quốc tế, marketing và sản xuất nội dung, mở rộng khả năng kinh doanh từ Hàn Quốc ra toàn cầu.',
       'meta.ogDescription': 'Kết nối y tế và con người, thương hiệu và thị trường. BTalk Partners.',

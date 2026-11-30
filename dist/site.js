@@ -18,10 +18,8 @@ function detectLanguage() {
   if (fromUrl) return fromUrl;
   const fromStorage = normalizeLanguage(stored);
   if (fromStorage) return fromStorage;
-  for (const candidate of navigator.languages || [navigator.language]) {
-    const match = normalizeLanguage(candidate);
-    if (match) return match;
-  }
+  // Keep the canonical homepage consistent with its server-rendered Korean text.
+  // Visitors can still choose another language or open an explicit ?lang= link.
   return I18N.defaultLanguage;
 }
 
@@ -54,6 +52,9 @@ function applyLanguage(language, { persist = true } = {}) {
   setMeta('meta[name="description"]', t('meta.description'));
   setMeta('meta[property="og:title"]', t('meta.title'));
   setMeta('meta[property="og:description"]', t('meta.ogDescription'));
+  setMeta('meta[property="og:locale"]', { ko: 'ko_KR', en: 'en_US', zh: 'zh_CN', ja: 'ja_JP', vi: 'vi_VN' }[currentLanguage]);
+  setMeta('meta[name="twitter:title"]', t('meta.title'));
+  setMeta('meta[name="twitter:description"]', t('meta.ogDescription'));
 
   document.querySelectorAll('[data-i18n]').forEach(element => {
     const value = t(element.dataset.i18n);
